@@ -1,21 +1,21 @@
 # Design preview: NEL and Damian McCarthy homepages
 
-Client review demo prepared by Design Ally Ltd. **Revision 1** (9 December 2026), made after the client's feedback on the first test sites.
+Client review demo prepared by Design Ally Ltd. **Revision 2** (21 December 2026), made after the client's second round of feedback (15 to 16 December). This is the final design round for the homepages.
 
 | Folder | Site | Test link |
 | --- | --- | --- |
 | `nel/` | Nationwide Employment Lawyers homepage | https://neldemo.web-testlink.com |
 | `damian/` | Damian McCarthy homepage (personal site) | https://damian.web-testlink.com |
 
-Each folder is a self-contained static site: `index.html` plus an `img/` folder. No build step and no dependencies. Fonts load from Google Fonts. The enquiry and callback forms run in the browser only and send nothing.
+Each folder is a self-contained static site: `index.html` plus an `img/` folder. No build step and no dependencies. Fonts load from Google Fonts. The request-contact forms and the time-limit checker run in the browser only and send nothing.
 
 ## Before you deploy: checklist
 
-- [ ] **The file layout has changed.** The old root `index.html` and `damian.html` are gone. Deploy the **contents** of `nel/` to the neldemo test link, and the **contents** of `damian/` to the damian test link, so each `index.html` sits at the root of its subdomain with its `img/` folder beside it.
-- [ ] **Upload the `img/` folders.** Both pages now use real photos (`nel/img/nel-team.jpg`, `damian/img/damian-portrait.jpg`). Without them the hero shows an empty frame.
+- [ ] **Same layout as Revision 1.** Deploy the **contents** of `nel/` to the neldemo test link, and the **contents** of `damian/` to the damian test link, so each `index.html` sits at the root of its subdomain with its `img/` folder beside it.
+- [ ] **Upload the `img/` folders, including the new photos.** NEL: `nel/img/nel-team.jpg` and `nel/img/damian-portrait.jpg` (new, used in the navy Senior Advocate section). Damian: `damian/img/damian-hero.jpg` and `damian/img/damian-hero-sq.jpg` (new wooden-background photo; the square one is used on phones). `damian-portrait.jpg` is no longer used on Damian's site: delete it from that test folder.
 - [ ] **Keep both pages out of Google.** Each `index.html` already has `<meta name="robots" content="noindex, nofollow">` in its `<head>`. Do not remove it. If you can, password-protect the test folders as well.
 - [ ] **Clear any cache** on the test server (and Cloudflare, if used) so the client sees the new version, not the old dark design.
-- [ ] **Check both links on a phone** after deploying: the menu button, a dropdown, the enquiry form and the callback booking.
+- [ ] **Check both links on a phone** after deploying: the menu button, a dropdown, the time-limit checker and the request-contact form. On NEL, check the phone number shows in the navy bar at the top.
 
 ## Deploying to the test links
 
@@ -24,6 +24,26 @@ Each folder is a self-contained static site: `index.html` plus an `img/` folder.
 3. Upload everything inside `damian/` to the damian folder.
 4. Open both links in a private browser window and run through the checklist above.
 5. Tell Ahmed when it's live, so the client can be messaged.
+
+## What changed in Revision 2
+
+Both sites:
+- New box-style logos drawn in code (SVG inside the HTML, no image file). Damian's is redrawn from his current logo; NEL's is a new draft to match. **NEL's logo is a draft for approval only.**
+- More shades of blue across sections, plus hover and scroll effects: cards fill navy on hover, photos zoom gently on scroll, process line draws in.
+- "Request contact" form at the bottom of the page replaces the pop-up enquiry and the date/time booking. It asks for email and mobile (both required), screens by earnings and insurance, and points people with little money to free advice (ACAS, Citizens Advice, LawWorks).
+- New "Check your time limit" tool: enter a date, it shows the usual deadline (6 months less a day from 1 October 2026, 3 months less a day before) and days left. **Awaiting Damian's approval of the wording and logic.**
+- Fix: moving the mouse quickly from one dropdown to the next no longer closes the new one.
+
+NEL homepage:
+- Phone number always visible in a navy bar at the top (it was hidden on laptops in Revision 1).
+- "Case studies" dropdown and section; scrolling strip of employer types; Damian's photo in the Senior Advocate section.
+- Good-fit threshold in the form: £70k+ earnings or legal expenses insurance.
+
+Damian homepage:
+- Full-width hero with the wooden-background photo and a longer opening paragraph.
+- Slater and Gordon quote in its own large box; Whistleblowing and Discrimination as two equal, bold cards.
+- "What other lawyers say" now comes before "How I run your case", with shaded boxes.
+- Lower-budget enquiries are pointed to NEL (inert link) and free advice. Good fit: £100k+ or insurance.
 
 ## What changed in Revision 1
 
@@ -45,7 +65,8 @@ Damian homepage:
 
 - **Homepages only.** Every link to an inner page (menu items, footer links, article cards) is deliberately a dead `#` link: it looks and behaves like a link but keeps the visitor on the homepage. Inner pages are built after the homepages are approved. Do not point any link at the client's current websites.
 - **Photos are temporary and low resolution.** Damian's portrait was cut out of a small banner and the team photo is 607px wide in the original. They are fine for review, but they will look soft on large screens. The client is arranging new photos; swap them in when they arrive, keeping the same file names.
-- **Still placeholder:** fee figures, case outcomes, the case selection, and all regulatory wording. Do not change the FCA statement without written approval from the client.
+- **Still placeholder:** fee figures, case outcomes, the case selection, the endorsement quotes on Damian's site (only the Slater and Gordon quote is confirmed), the time-limit checker wording, and all regulatory wording. No star ratings are shown until the client provides a real review source. Do not change the FCA statement without written approval from the client.
 - The preview bar at the top of each page ("Design preview by Design Ally Ltd") stays on the test links. It comes off at launch.
+- Watch for class-name clashes when moving sections into WordPress: two clashes (`.sm`, `.alt`) were found and fixed in this revision.
 - The final sites will be built in WordPress, so any effect here must be reproducible there with plain CSS and vanilla JavaScript.
 - Do not change anything else in the pages without checking with Ahmed first.

@@ -4,36 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Damian McCarthy</title>
-<meta name="claude:search" content="Design preview of a light white-and-blue personal homepage for a Senior Advocate who represents employees at the Employment Tribunal. Visitors read what a Senior Advocate does, browse expertise through dropdown menus, step through how a case is run, read endorsements and book a callback. Calm, premium legal profile website.">
+<meta name="claude:search" content="Design preview of a personal homepage for a Senior Advocate who represents employees at the Employment Tribunal. A full-width photo hero, endorsements from other lawyers, an eight-stage case walkthrough, a time-limit checker and a request-contact form. Navy, blue and white professional legal website.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Damian McCarthy, Senior Advocate: twenty years representing employees at the Employment Tribunal in complex whistleblowing and discrimination claims.">
+<meta name="description" content="Damian McCarthy, Senior Advocate: twenty years representing employees at the Employment Tribunal in complex, high-value whistleblowing and discrimination claims.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
 <style>
-/* VOICE: a senior advocate's personal page; quiet authority, more white space than the firm site.
-   IDEA: the profile page of a leading advocate: portrait, name, then the case for representation.
-   PICTURE: a tall studio-style portrait of Damian beside his name and promise.
-   COLOUR and TYPE: shared with NEL: white, pale blue, deep navy, mid blue, black details; Libre Caslon and Hanken Grotesk.
-   LAYOUT: portrait-led hero, key explanation straight after, then expertise, case process, endorsements, booking. */
-:root{color-scheme:light;--white:#FFFFFF;--mist:#F3F6FA;--sky:#E6EEF8;--navy:#0E2747;--blue:#2563A8;--blue-2:#1B4F8A;--ink:#0B0D12;--ink-2:#4A5566;--line:#DCE3EC;
+/* VOICE: a senior advocate's personal site; authority with warmth, for high earners with serious claims.
+   IDEA: a leading advocate's chambers: the man in his room, then the case for instructing him.
+   PICTURE: full-width photo of Damian in a wood-panelled room, navy light falling across the text side.
+   COLOUR and TYPE: shades of blue from pale sky to deep navy on white, black details; Libre Caslon and Hanken Grotesk.
+   LAYOUT: photo hero, Senior Advocate explained with the Slater Gordon quote, two lead practice areas, endorsements, case stages, deadline checker, cases, FAQ, request contact. */
+:root{color-scheme:light;--white:#FFFFFF;--mist:#F3F6FA;--sky:#E4EDF8;--sky-2:#CFE0F3;--navy:#0E2747;--navy-2:#163A66;--blue:#2563A8;--blue-2:#1B4F8A;--bright:#5B9BD5;--ink:#0B0D12;--ink-2:#4A5566;--line:#DCE3EC;
 --serif:"Libre Caslon Text",Georgia,"Times New Roman",serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--ease:cubic-bezier(.2,.7,.1,1)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance;color:var(--navy)}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:max(24px,5vw)}
-.btn{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;min-height:48px;padding:12px 22px;border:1px solid var(--blue);background:var(--blue);color:#fff;font:600 15px var(--sans);text-decoration:none;border-radius:3px;cursor:pointer;transition:background .3s,border-color .3s,color .3s}
-.btn:hover{background:var(--navy);border-color:var(--navy)}
+.btn{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;min-height:48px;padding:12px 22px;border:1px solid var(--blue);background:var(--blue);color:#fff;font:600 15px var(--sans);text-decoration:none;border-radius:3px;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:border-color .3s,color .3s,box-shadow .3s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--navy);transform:translateX(-101%);transition:transform .45s var(--ease);z-index:-1}
+.btn:hover::before{transform:none}.btn:hover{border-color:var(--navy);box-shadow:0 12px 26px -14px rgba(14,39,71,.6)}
 .btn .ar{transition:transform .3s var(--ease)}.btn:hover .ar{transform:translateX(3px)}
-.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}.btn.ghost:hover{color:#fff}
+.btn.light{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}.btn.light::before{background:#fff}.btn.light:hover{color:var(--navy);border-color:#fff}
 .btn.sm{min-height:42px;padding:9px 16px;font-size:14px}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+:focus-visible{outline:2px solid var(--bright);outline-offset:3px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:8px 12px;z-index:200}.skip:focus{left:16px}
-.rv{transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.pre{opacity:0;transform:translateY(18px)}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rv{transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.pre{opacity:0;transform:translateY(22px)}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv.pre{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -46,21 +49,23 @@ a{color:inherit}
 .pv button{background:none;border:0;font:inherit;color:inherit;cursor:pointer;min-height:32px}
 header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
 header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px -18px rgba(14,39,71,.35)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:16px}
-.logo{text-decoration:none;display:block;line-height:1.1}
-.logo b{display:block;font:400 23px var(--serif);color:var(--navy);white-space:nowrap}
-.logo small{display:block;font-size:12.5px;color:var(--blue-2);margin-top:4px;letter-spacing:.01em}
-nav.main{display:flex;align-items:center;gap:4px}
-.nb{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;min-height:44px;padding:8px 12px;background:none;border:0;font:500 15px var(--sans);color:var(--ink);cursor:pointer;text-decoration:none;border-radius:3px}
-.nb:hover,.nb[aria-expanded=true]{color:var(--blue);background:var(--mist)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:12px}
+.logo{display:block;line-height:0;text-decoration:none}.logo svg{height:54px;width:auto;display:block}
+nav.main{display:flex;align-items:center;gap:2px}
+.nb{position:relative;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;min-height:44px;padding:8px 12px;background:none;border:0;font:500 15px var(--sans);color:var(--ink);cursor:pointer;text-decoration:none;border-radius:3px}
+.nb::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nb:hover::after,.nb[aria-expanded=true]::after{transform:scaleX(1)}
+.nb:hover,.nb[aria-expanded=true]{color:var(--blue)}
 .nb svg{width:10px;height:10px;transition:transform .25s}.nb[aria-expanded=true] svg{transform:rotate(180deg)}
 .dd{position:relative}
-.panel{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,6px);background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 24px 60px -24px rgba(14,39,71,.35);padding:16px;opacity:0;visibility:hidden;transition:opacity .2s,transform .25s var(--ease),visibility .2s;width:max-content;max-width:min(600px,92vw)}
+.panel{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,8px);background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 28px 60px -26px rgba(14,39,71,.4);padding:14px;opacity:0;visibility:hidden;transition:opacity .2s,transform .3s var(--ease),visibility .2s;width:max-content;max-width:min(600px,92vw)}
+.panel::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:8px 8px 0 0;background:linear-gradient(90deg,var(--navy),var(--bright))}
 .dd.open .panel{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.panel .grid{display:grid;grid-template-columns:minmax(0,280px);gap:2px}
-.panel.wide .grid{grid-template-columns:repeat(2,minmax(0,240px))}
-.panel a{display:block;padding:10px 12px;border-radius:4px;text-decoration:none}
+.panel .grid{display:grid;grid-template-columns:minmax(0,290px);gap:2px}
+.panel a{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start;padding:10px 12px;border-radius:5px;text-decoration:none;transition:background .2s}
 .panel a:hover{background:var(--mist)}
+.panel a i{width:30px;height:30px;border-radius:6px;background:var(--sky);color:var(--blue);display:grid;place-items:center;font:600 13px var(--sans);font-style:normal;transition:background .2s,color .2s}
+.panel a:hover i{background:var(--blue);color:#fff}
 .panel a b{display:block;font-weight:600;font-size:15px;color:var(--navy)}
 .panel a span{display:block;font-size:13.5px;color:var(--ink-2);line-height:1.4;margin-top:2px}
 .burger{display:none;min-height:44px;padding:0 14px;border:1px solid var(--line);background:#fff;border-radius:3px;font:600 14px var(--sans);color:var(--navy);cursor:pointer}
@@ -74,59 +79,55 @@ nav.main{display:flex;align-items:center;gap:4px}
 .drawer details div{padding-bottom:10px}
 .drawer .lk{border-bottom:1px solid var(--line)}
 .drawer .cta{margin-top:24px;display:grid;gap:12px}
-@media(max-width:1060px){nav.main{display:none}.burger{display:inline-block}}
+@media(max-width:1100px){nav.main{display:none}.burger{display:inline-block}}
+@media(max-width:420px){.logo svg{height:46px}}
 </style>
-<div class="pv" id="pv"><div class="wrap"><span><b>Design preview</b> by Design Ally Ltd · Revision 1 · Draft content for approval</span><button type="button" id="pvx">Hide ✕</button></div></div>
+<div class="pv" id="pv"><div class="wrap"><span><b>Design preview</b> by Design Ally Ltd · Revision 2 · Draft content for approval</span><button type="button" id="pvx">Hide ✕</button></div></div>
 <header id="hdr">
   <div class="wrap bar">
-    <a class="logo" href="#top"><b>Damian McCarthy</b><small>Senior Advocate · Employment Tribunal</small></a>
+    <a class="logo" href="#top" aria-label="Damian McCarthy, Employment Law"><svg viewBox="0 0 236 64" role="img" aria-hidden="true"><rect width="236" height="64" rx="2" fill="#0E2747"/><rect width="6" height="64" fill="#5B9BD5"/><text x="20" y="31" fill="#fff" font-family="Hanken Grotesk,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="-.2">Damian McCarthy</text><text x="20" y="50" fill="#9EC3EA" font-family="Hanken Grotesk,Arial,sans-serif" font-size="13" font-weight="500" letter-spacing=".4">Employment Law</text></svg></a>
     <nav class="main" aria-label="Main" id="mainnav"></nav>
     <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="drawer">Menu</button>
   </div>
 </header>
 <div class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-label="Menu">
-  <div class="top"><span class="logo"><b>Damian McCarthy</b></span><button class="burger" type="button" id="dclose" style="display:inline-block">Close</button></div>
+  <div class="top"><span class="logo"><svg viewBox="0 0 236 64" style="height:46px" aria-hidden="true"><rect width="236" height="64" rx="2" fill="#0E2747"/><rect width="6" height="64" fill="#5B9BD5"/><text x="20" y="31" fill="#fff" font-family="Hanken Grotesk,Arial,sans-serif" font-size="22" font-weight="500">Damian McCarthy</text><text x="20" y="50" fill="#9EC3EA" font-family="Hanken Grotesk,Arial,sans-serif" font-size="13" font-weight="500">Employment Law</text></svg></span><button class="burger" type="button" id="dclose" style="display:inline-block">Close</button></div>
   <div id="drawnav" style="margin-top:20px"></div>
-  <div class="cta"><a class="btn" href="#consult">Request a consultation <span class="ar">→</span></a><p style="color:var(--ink-2);font-size:15px">0333 242 3851 · enquiry@natemplaw.co.uk</p></div>
+  <div class="cta"><a class="btn" href="#contact">Request contact <span class="ar">→</span></a><p style="color:var(--ink-2);font-size:15px">0333 242 3851 · enquiry@natemplaw.co.uk</p></div>
 </div>
 
 <main id="main">
 <style>
-.hero{padding-block:clamp(36px,5vw,72px) clamp(56px,7vw,100px)}
-.hero .g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:center}
-.pt{position:relative;animation:fade 1s .1s var(--ease) both}
-.pframe{position:relative;aspect-ratio:4/5;max-width:100%;border-radius:6px;overflow:hidden;background:linear-gradient(165deg,#EEF3F9 0%,#D8E3F0 100%)}
-.pframe img{display:block;width:100%;height:100%;object-fit:cover;object-position:53% 0;animation:settle 1.6s var(--ease) both}
-@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
-.pframe{box-shadow:0 30px 60px -34px rgba(14,39,71,.55)}
-.pt::after{content:"";position:absolute;left:-14px;top:22px;bottom:-14px;width:3px;background:var(--blue);border-radius:2px}
-.avail{position:absolute;right:-18px;bottom:28px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:30px;padding:10px 16px;font-size:13.5px;color:var(--navy);box-shadow:0 16px 40px -22px rgba(14,39,71,.5);animation:fade 1s .8s var(--ease) both}
-.avail i{width:8px;height:8px;border-radius:50%;background:#2E8B57;position:relative;flex:none}
-.avail i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid #2E8B57;animation:ping 2s ease-out infinite}
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;isolation:isolate}
+.hero .ph{position:absolute;inset:64px 0 0 0;z-index:-2;background:url(img/damian-hero.jpg) 78% 0/cover no-repeat;transform:scale(calc(1 + var(--sp,0)*.05));transform-origin:75% 30%;animation:heroin 1.8s var(--ease) both}
+@keyframes heroin{from{opacity:0;transform:scale(1.06)}to{opacity:1}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--navy) 64px,rgba(14,39,71,0) 170px),linear-gradient(90deg,rgba(14,39,71,.96) 0%,rgba(14,39,71,.9) 32%,rgba(14,39,71,.55) 52%,rgba(14,39,71,.08) 72%,rgba(14,39,71,0) 100%),linear-gradient(0deg,rgba(14,39,71,.55),transparent 35%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,.38fr);min-height:min(700px,86svh);align-items:center;padding-block:clamp(56px,7vw,96px)}
+.hero .k{display:inline-flex;align-items:center;gap:10px;font-size:14.5px;color:#BFD6EE;font-weight:600;animation:fade .8s .2s var(--ease) both}
+.hero .k i{width:8px;height:8px;border-radius:50%;background:#55C08A;position:relative;flex:none}
+.hero .k i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid #55C08A;animation:ping 2s ease-out infinite}
 @keyframes ping{from{transform:scale(.6);opacity:1}to{transform:scale(1.9);opacity:0}}
-.hero .k{font-size:15px;color:var(--blue-2);font-weight:600;animation:fade .8s .2s var(--ease) both}
-.hero h1{margin-top:16px;font-size:clamp(36px,4.6vw,60px);line-height:1.06;letter-spacing:-.015em}
+.hero h1{margin-top:18px;color:#fff;font-size:clamp(36px,4.5vw,60px);line-height:1.05;letter-spacing:-.015em}
 .hero h1 .ln{display:block;overflow:hidden}.hero h1 .ln span{display:inline-block;animation:up .9s var(--ease) both}
-.hero h1 .ln:nth-child(2) span{animation-delay:.1s}.hero h1 em{color:var(--blue);font-style:italic}
+.hero h1 .ln:nth-child(2) span{animation-delay:.1s}.hero h1 em{color:#9EC3EA;font-style:italic}
 @keyframes up{from{transform:translateY(100%)}to{transform:none}}
-.hero .lead{margin-top:22px;font-size:clamp(17px,1.4vw,19px);color:var(--ink-2);max-width:33em;animation:fade .9s .35s var(--ease) both}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;animation:fade .9s .45s var(--ease) both}
-.hero .facts{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2);animation:fade .9s .55s var(--ease) both}
-.hero .facts b{display:block;font:400 24px var(--serif);color:var(--navy)}
-@media(max-width:860px){.hero .g{grid-template-columns:1fr}.pt{max-width:380px;margin-right:24px}.avail{right:-24px}}
-@media(max-width:600px){.pframe{aspect-ratio:1/1}.pframe img{object-position:53% 10%}.avail{bottom:14px}}
+.hero .lead{margin-top:20px;font-size:clamp(17px,1.35vw,19px);color:#D7E3F1;max-width:34em;animation:fade .9s .35s var(--ease) both}
+.hero .lead strong{color:#fff;font-weight:600}
+.hero .cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px;animation:fade .9s .45s var(--ease) both}
+.hero .cta small{flex-basis:100%;font-size:13.5px;color:#9FB4CC}
+.hero .facts{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);font-size:14px;color:#B8C8DB;animation:fade .9s .55s var(--ease) both}
+.hero .facts b{display:block;font:400 24px var(--serif);color:#fff}
+.hero .mob{display:none}
+@media(max-width:860px){.hero::before{background:linear-gradient(180deg,rgba(14,39,71,0) 0,rgba(14,39,71,.2) 220px,var(--navy) 300px)}.hero .ph{bottom:auto;height:330px;background:url(img/damian-hero-sq.jpg) 50% 15%/cover no-repeat;transform:none;animation:none}.hero .in{grid-template-columns:1fr;min-height:0;padding-top:290px}}
 </style>
 <section class="hero" id="top" aria-labelledby="h1">
-  <div class="wrap g">
-    <div class="pt">
-      <div class="pframe"><img src="img/damian-portrait.jpg" alt="Damian McCarthy, Senior Advocate" width="980" height="900"></div>
-      <span class="avail"><i aria-hidden="true"></i>Accepting a limited number of new cases</span>
-    </div>
+  <div class="ph" role="img" aria-label="Damian McCarthy, seated in a wood-panelled room"></div>
+  <div class="wrap in">
     <div>
-      <p class="k">Damian McCarthy, Senior Advocate</p>
+      <span class="k"><i aria-hidden="true"></i>Accepting a limited number of new cases</span>
       <h1 id="h1"><span class="ln"><span>I don’t just advise you.</span></span><span class="ln"><span><em>I represent you</em> at the Employment Tribunal.</span></span></h1>
-      <p class="lead">I represent employees in complex, high-value and high-profile claims, particularly whistleblowing and discrimination cases against banks, Big Four firms, government, regulators and the NHS.</p>
-      <div class="cta"><a class="btn" href="#consult">Request a consultation <span class="ar">→</span></a><a class="btn ghost" href="#process">How I run a case</a></div>
+      <p class="lead">I have a reputation as a <strong>tough and extremely effective advocate</strong>. For more than twenty years I have represented employees in complex, high-value and high-profile claims, particularly whistleblowing and discrimination cases against banks, Big Four firms, government, regulators and the NHS.</p>
+      <div class="cta"><a class="btn" href="#contact">Request contact <span class="ar">→</span></a><a class="btn light" href="#process">How I run a case</a><small>For senior professionals with complex or high-value claims, and clients with legal expenses insurance.</small></div>
       <div class="facts"><div><b>20 years</b>trained and practised as a barrister</div><div><b>Employees only</b>never for employers</div><div><b>London</b>acting nationwide</div></div>
     </div>
   </div>
@@ -135,6 +136,7 @@ nav.main{display:flex;align-items:center;gap:4px}
 <style>
 .sec{padding-block:clamp(64px,8vw,110px)}
 .sec.tint{background:var(--mist)}
+.sec.grad{background:linear-gradient(180deg,var(--sky) 0%,var(--mist) 55%,#fff 100%)}
 .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 56px;align-items:end;margin-bottom:44px}
 .head h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1}
 .head p{color:var(--ink-2)}
@@ -143,110 +145,162 @@ nav.main{display:flex;align-items:center;gap:4px}
 .sa h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1}
 .sa .txt p{color:var(--ink-2)}.sa .txt p+p{margin-top:14px}
 .sa .txt p.lg{font:400 clamp(20px,1.8vw,24px)/1.45 var(--serif);color:var(--navy)}
-.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(36px,5vw,56px)}
-.pill{background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px 22px;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
-.pill:hover{transform:translateY(-4px);box-shadow:0 22px 44px -26px rgba(14,39,71,.4)}
-.pill svg{width:34px;height:34px;stroke:var(--blue);fill:none;stroke-width:1.5}
+.feat{position:relative;margin-top:clamp(40px,5vw,60px);border-radius:10px;overflow:hidden;background:linear-gradient(120deg,var(--navy) 0%,var(--navy-2) 55%,var(--blue-2) 100%);color:#fff;padding:clamp(30px,4vw,52px) clamp(26px,4vw,60px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start;box-shadow:0 30px 70px -40px rgba(14,39,71,.7)}
+.feat::after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(91,155,213,.45),transparent 70%)}
+.feat .q{font:400 120px/.7 var(--serif);color:var(--bright)}
+.feat blockquote{position:relative;margin:0;font:italic 400 clamp(24px,2.6vw,34px)/1.3 var(--serif);color:#fff}
+.feat cite{display:block;margin-top:18px;font:600 15px var(--sans);font-style:normal;color:#BFD6EE}
+.feat cite span{font-weight:400;color:#9FB4CC}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.pill{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px 22px;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+.pill:hover{transform:translateY(-5px);box-shadow:0 24px 46px -28px rgba(14,39,71,.45);border-color:var(--sky-2)}
+.pill svg{width:40px;height:40px;padding:8px;border-radius:8px;background:var(--sky);stroke:var(--blue);fill:none;stroke-width:1.6;transition:background .3s,stroke .3s}
+.pill:hover svg{background:var(--blue);stroke:#fff}
 .pill h3{margin-top:14px;font-size:21px;line-height:1.25}
 .pill p{margin-top:8px;color:var(--ink-2);font-size:15.5px}
-@media(max-width:860px){.sa,.pillars{grid-template-columns:1fr}}
+@media(max-width:860px){.sa,.pillars{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.feat .q{font-size:80px}}
 </style>
-<section class="sec tint" id="advocate" aria-labelledby="h-sa">
+<section class="sec grad" id="advocate" aria-labelledby="h-sa">
   <div class="wrap">
     <div class="sa">
       <h2 id="h-sa" class="rv">What a Senior Advocate does, and why it matters for your case</h2>
-      <div class="txt rv">
+      <div class="txt rv d1">
         <p class="lg">Most employment lawyers advise, then hand your case to a barrister for the hearing. As a Senior Advocate, I physically represent you in the Employment Tribunal myself.</p>
         <p>I trained as a barrister and practised for twenty years. I am now a Senior Advocate within Nationwide Employment Lawyers, the firm I own with my business partner, Simon Armstrong, a solicitor specialising in employment law.</p>
         <p>Experienced Tribunal advocates are rare. I take on a very limited number of clients so that every case gets my full attention, from the first call to the final hearing.</p>
       </div>
     </div>
+    <figure class="feat rv" style="margin-inline:0">
+      <span class="q" aria-hidden="true">“</span>
+      <div><blockquote>Very strong tactical acumen, coupled with a skilful and no-nonsense style and a highly client-focused approach.</blockquote><cite>Partner, <span>Slater and Gordon</span></cite></div>
+    </figure>
     <div class="pillars">
       <article class="pill rv"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 4l12 5v8c0 7-5 11-12 13C10 28 5 24 5 17V9z"/><path d="M12 17l4 4 7-8"/></svg><h3>Representation, not just advice</h3><p>The person who builds your case is the person who presents it.</p></article>
-      <article class="pill rv"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M6 28h22M9 28V14M15 28V9M21 28V16M27 28V11"/></svg><h3>Complex, high-value claims</h3><p>Hearings from one day to trials lasting thirty days or more.</p></article>
-      <article class="pill rv"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="7" y="14" width="20" height="14" rx="2"/><path d="M11 14v-4a6 6 0 0112 0v4"/></svg><h3>Confidential from day one</h3><p>Many clients work in regulated or sensitive roles. Nothing is shared with your employer.</p></article>
+      <article class="pill rv d1"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M6 28h22M9 28V14M15 28V9M21 28V16M27 28V11"/></svg><h3>Complex, high-value claims</h3><p>Hearings from one day to trials lasting thirty days or more.</p></article>
+      <article class="pill rv d2"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="7" y="14" width="20" height="14" rx="2"/><path d="M11 14v-4a6 6 0 0112 0v4"/></svg><h3>Confidential from day one</h3><p>Many clients work in regulated or sensitive roles. Nothing is shared with your employer.</p></article>
     </div>
   </div>
 </section>
 
 <style>
-.exp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.ex{border:1px solid var(--line);border-radius:6px;padding:26px 24px;background:#fff;transition:border-color .3s,transform .4s var(--ease)}
-.ex:hover{border-color:#C9D6E6;transform:translateY(-3px)}
-.ex h3{font-size:24px}
-.ex p{margin-top:10px;color:var(--ink-2);font-size:15.5px}
-.ex ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.ex li{font-size:13.5px;padding:5px 11px;border-radius:20px;background:var(--sky);color:var(--blue-2)}
-.ex.main{grid-row:span 2;background:var(--navy);border-color:var(--navy);display:flex;flex-direction:column}
-.ex.main h3{color:#fff;font-size:30px}.ex.main p{color:#C3CEDC;font-size:16.5px}
-.ex.main li{background:rgba(255,255,255,.1);color:#fff}
-.ex.main .sub{margin-top:auto;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:#9EBCE2}
-.exp .col{display:grid;gap:16px}
-@media(max-width:860px){.exp{grid-template-columns:1fr}.ex.main{grid-row:auto}}
+.lead2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.big{position:relative;overflow:hidden;border-radius:10px;padding:clamp(26px,3vw,38px);background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 70%,var(--blue-2) 130%);color:#C9D7E8;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.big:hover{transform:translateY(-6px);box-shadow:0 34px 70px -38px rgba(14,39,71,.8)}
+.big::after{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,var(--bright),transparent)}
+.big .tag{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--bright)}
+.big h3{margin-top:8px;color:#fff;font-size:clamp(28px,2.6vw,34px);font-weight:700;line-height:1.15}
+.big p{margin-top:12px;font-size:16.5px}
+.big ul{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.big li{font-size:14px;padding:6px 12px;border-radius:20px;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.14);transition:background .3s}
+.big:hover li{background:rgba(91,155,213,.22)}
+.big .sub{margin-top:auto;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);font-size:14.5px;color:#BFD6EE}
+.small2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.mini{border:1px solid var(--line);border-radius:10px;padding:24px 26px;background:#fff;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;transition:border-color .3s,transform .4s var(--ease)}
+.mini:hover{border-color:var(--sky-2);transform:translateY(-3px)}
+.mini i{width:44px;height:44px;border-radius:8px;background:var(--sky);color:var(--blue);display:grid;place-items:center;font:700 18px var(--serif);font-style:normal}
+.mini h3{font-size:22px}.mini p{margin-top:6px;color:var(--ink-2);font-size:15.5px}
+@media(max-width:860px){.lead2,.small2{grid-template-columns:1fr}}
 </style>
 <section class="sec" id="expertise" aria-labelledby="h-ex">
   <div class="wrap">
-    <div class="head rv"><h2 id="h-ex">Where I can help</h2><p>I act only for employees, in four areas of employment law, against the employers my clients most often face.</p></div>
-    <div class="exp">
-      <article class="ex main rv"><h3>Whistleblowing</h3><p>My main area of practice: employees who raised concerns about wrongdoing and suffered for it.</p>
+    <div class="head rv"><h2 id="h-ex">Where I can help</h2><p>I act only for employees. My practice centres on two areas, against the employers my clients most often face.</p></div>
+    <div class="lead2">
+      <article class="big rv"><span class="tag">Main area of practice</span><h3>Whistleblowing</h3><p>Employees who raised concerns about wrongdoing, fraud, patient safety or regulatory breaches, and suffered for it.</p>
         <ul><li>Banks and financial institutions</li><li>Big Four and accountancy firms</li><li>Civil servants and MPs’ staff</li><li>Official Secrets Act matters</li><li>Regulators and professional bodies</li><li>NHS doctors</li></ul>
         <p class="sub">I have brought several claims against one of the Big Four.</p></article>
-      <div class="col">
-        <article class="ex rv"><h3>Discrimination and harassment</h3><p>Against the same employers, including in pay, promotion and dismissal.</p><ul><li>Sex</li><li>Race</li><li>Disability</li><li>Sexual harassment</li><li>Racial harassment</li></ul></article>
-        <article class="ex rv"><h3>Unfair dismissal</h3><p>Especially where discrimination or whistleblowing lies behind the dismissal.</p></article>
-        <article class="ex rv"><h3>Stress and harassment</h3><p>Where sustained bullying or pressure follows one of the acts above and damages your health or career.</p></article>
-      </div>
+      <article class="big rv d1"><span class="tag">Main area of practice</span><h3>Discrimination and harassment</h3><p>Discrimination in pay, promotion and dismissal, and harassment that violates your dignity at work, against the same employers.</p>
+        <ul><li>Sex discrimination</li><li>Race discrimination</li><li>Disability discrimination</li><li>Sexual harassment</li><li>Racial harassment</li></ul>
+        <p class="sub">Often brought together with whistleblowing or dismissal claims.</p></article>
+    </div>
+    <div class="small2">
+      <article class="mini rv"><i aria-hidden="true">D</i><div><h3>Unfair dismissal</h3><p>Especially where discrimination or whistleblowing lies behind the dismissal.</p></div></article>
+      <article class="mini rv d1"><i aria-hidden="true">S</i><div><h3>Stress and harassment</h3><p>Where sustained bullying or pressure follows one of the acts above and damages your health or career.</p></div></article>
     </div>
   </div>
 </section>
 
 <style>
-.cs{position:relative}
-.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 20px;scrollbar-width:thin;scrollbar-color:var(--blue) transparent}
-.st{flex:0 0 min(340px,82vw);scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px 24px;display:flex;flex-direction:column;min-height:300px;transition:border-color .3s}
-.st:hover{border-color:var(--blue)}
-.st .n{font:400 44px/1 var(--serif);color:var(--sky);-webkit-text-stroke:1px var(--blue);transition:color .4s}
+.qg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.qc{position:relative;overflow:hidden;margin:0;border-radius:10px;padding:30px 28px 26px;background:linear-gradient(160deg,#fff 0%,var(--sky) 100%);border:1px solid var(--sky-2);display:flex;flex-direction:column;isolation:isolate;transition:color .4s,border-color .4s,transform .5s var(--ease)}
+.qc:nth-child(2),.qc:nth-child(3){background:linear-gradient(160deg,var(--sky) 0%,var(--sky-2) 100%)}
+.qc::before{content:"";position:absolute;inset:0;background:linear-gradient(150deg,var(--navy),var(--navy-2));transform:translateY(101%);transition:transform .6s var(--ease);z-index:-1}
+.qc:hover::before{transform:none}.qc:hover{border-color:var(--navy);transform:translateY(-4px)}
+.qc .mk{font:400 64px/.6 var(--serif);color:var(--blue);height:28px;transition:color .4s}
+.qc blockquote{margin:14px 0 0;font:400 clamp(19px,1.6vw,22px)/1.45 var(--serif);color:var(--navy);transition:color .4s}
+.qc blockquote strong{font-weight:700;color:var(--blue-2);transition:color .4s}
+.qc cite{margin-top:auto;padding-top:20px;font:600 14px var(--sans);font-style:normal;color:var(--ink-2);transition:color .4s}
+.qc:hover blockquote{color:#fff}.qc:hover blockquote strong{color:#9EC3EA}.qc:hover cite{color:#BFD6EE}.qc:hover .mk{color:var(--bright)}
+@media(max-width:760px){.qg{grid-template-columns:1fr}}
+</style>
+<section class="sec tint" id="endorsements" aria-labelledby="h-en">
+  <div class="wrap">
+    <div class="head rv"><h2 id="h-en">What other lawyers say</h2><p>Many of my cases come through other lawyers. These are the people who see my work up close.</p></div>
+    <div class="qg">
+      <figure class="qc rv"><span class="mk" aria-hidden="true">“</span><blockquote>Damian is extremely knowledgeable, <strong>a determined and skilful advocate</strong>. Act fast to make sure he is on your team, for fear he turns up on the other side.</blockquote><cite>Partner, regional law firm</cite></figure>
+      <figure class="qc rv d1"><span class="mk" aria-hidden="true">“</span><blockquote>He sees the wider dimensions of <strong>sensitive, high-profile litigation</strong> without losing sight of the case. You would want him on your side.</blockquote><cite>Senior Partner, City law firm</cite></figure>
+      <figure class="qc rv"><span class="mk" aria-hidden="true">“</span><blockquote>His ability to <strong>steer very complex cases and difficult witnesses</strong> in the right direction, whilst keeping cool.</blockquote><cite>Senior Partner, law firm</cite></figure>
+      <figure class="qc rv d1"><span class="mk" aria-hidden="true">“</span><blockquote>At the top of my list when it comes to <strong>instructing counsel for employment tribunal work</strong>.</blockquote><cite>Solicitor, City law firm</cite></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 20px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.st{flex:0 0 min(340px,82vw);scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px 24px;display:flex;flex-direction:column;min-height:300px;transition:border-color .3s,box-shadow .4s,transform .4s var(--ease)}
+.st:hover{border-color:var(--bright);box-shadow:0 24px 46px -30px rgba(14,39,71,.5);transform:translateY(-4px)}
+.st .n{font:400 46px/1 var(--serif);color:var(--sky);-webkit-text-stroke:1px var(--blue);transition:color .4s}
 .st:hover .n{color:var(--blue)}
 .st .w{margin-top:16px;font-size:13.5px;color:var(--blue-2);font-weight:600}
 .st h3{margin-top:6px;font-size:22px;line-height:1.2}
 .st p{margin-top:10px;color:var(--ink-2);font-size:15.5px}
-.st .me{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--navy);font-weight:500}
-.ctl{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:10px}
-.ctl .cnt{font-size:14px;color:var(--ink-2)}
+.st .me{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--navy);font-weight:600}
+.ctl{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:8px}
+.prog{flex:1;max-width:420px;height:3px;border-radius:2px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;width:12.5%;background:linear-gradient(90deg,var(--blue),var(--bright));transition:width .3s}
+.ctl .cnt{font-size:14px;color:var(--ink-2);white-space:nowrap}
 .ctl .arr{display:flex;gap:8px}
 .ctl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:18px;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
 .ctl button:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 </style>
-<section class="sec tint" id="process" aria-labelledby="h-pr">
+<section class="sec" id="process" aria-labelledby="h-pr">
   <div class="wrap">
-    <div class="head rv"><h2 id="h-pr">How I run your case, start to finish</h2><p>Eight stages of a Tribunal claim, and what I do at each one. Scroll sideways or use the arrows.</p></div>
-    <div class="cs rv">
+    <div class="head rv"><h2 id="h-pr">How I run your case, start to finish</h2><p>Eight stages of a Tribunal claim, and what I do at each one. Swipe, scroll sideways or use the arrows.</p></div>
+    <div class="rv">
       <div class="track" id="track" tabindex="0" aria-label="Stages of a Tribunal case"></div>
-      <div class="ctl"><span class="cnt" id="cnt">Stage 1 of 8</span><div class="arr"><button type="button" id="prv" aria-label="Previous stage">←</button><button type="button" id="nxt" aria-label="Next stage">→</button></div></div>
+      <div class="ctl"><span class="cnt" id="cnt">Stage 1 of 8</span><span class="prog" aria-hidden="true"><i id="pbar"></i></span><div class="arr"><button type="button" id="prv" aria-label="Previous stage">←</button><button type="button" id="nxt" aria-label="Next stage">→</button></div></div>
     </div>
   </div>
 </section>
 
 <style>
-.qg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.qc{position:relative;overflow:hidden;margin:0;border:1px solid var(--line);border-radius:6px;padding:28px 24px;background:#fff;display:flex;flex-direction:column;isolation:isolate;transition:color .4s,border-color .4s}
-.qc::before{content:"";position:absolute;inset:0;background:var(--navy);transform:translateY(101%);transition:transform .55s var(--ease);z-index:-1}
-.qc:hover::before{transform:none}.qc:hover{border-color:var(--navy)}
-.qc blockquote{margin:0;font:400 19px/1.45 var(--serif);color:var(--navy);transition:color .4s}
-.qc cite{margin-top:auto;padding-top:20px;font:500 14px var(--sans);font-style:normal;color:var(--ink-2);transition:color .4s}
-.qc:hover blockquote{color:#fff}.qc:hover cite{color:#9EBCE2}
-.qc.w{grid-column:span 2}.qc.w blockquote{font-size:clamp(21px,2vw,26px)}
-@media(max-width:900px){.qg{grid-template-columns:1fr 1fr}.qc.w{grid-column:1/-1}}@media(max-width:600px){.qg{grid-template-columns:1fr}}
+.chk{background:linear-gradient(125deg,var(--navy) 0%,var(--navy-2) 50%,var(--blue) 130%);color:#D7E3F1;position:relative;overflow:hidden}
+.chk::before{content:"";position:absolute;left:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(91,155,213,.35),transparent 70%)}
+.chk .g{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(60px,7vw,96px)}
+.chk h2{color:#fff;font-size:clamp(30px,3.4vw,44px);line-height:1.1}
+.chk .l p{margin-top:14px;max-width:32em}
+.tool{background:#fff;color:var(--ink);border-radius:10px;padding:clamp(22px,3vw,32px);box-shadow:0 34px 70px -40px rgba(0,0,0,.6)}
+.tool label{display:block;font-weight:600;font-size:15px;color:var(--navy)}
+.tool .row{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.tool input[type=date]{flex:1 1 200px;min-height:50px;padding:10px 14px;border:1px solid var(--line);border-radius:4px;font:16px var(--sans);color:var(--ink);background:#fff}
+.out{margin-top:18px;border-radius:6px;padding:18px;background:var(--mist);animation:fade .4s var(--ease) both}
+.out .dl{font:400 clamp(24px,2.4vw,30px)/1.2 var(--serif);color:var(--navy);margin-top:4px}
+.out .lbl{font-size:13.5px;color:var(--ink-2);font-weight:600}
+.out .days{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:20px;font:600 13.5px var(--sans);background:var(--sky);color:var(--blue-2)}
+.out.warn{background:#FFF7E8}.out.warn .days{background:#F8E3B5;color:#7A5A12}
+.out.bad{background:#FDF2F2}.out.bad .days{background:#F5D3D3;color:#8E2323}
+.out p{margin-top:10px;font-size:14.5px;color:var(--ink-2)}
+.tool .fine{margin-top:14px;font-size:13px;color:var(--ink-2)}
+.tool .fine a{color:var(--blue)}
+@media(max-width:860px){.chk .g{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="endorsements" aria-labelledby="h-en">
-  <div class="wrap">
-    <div class="head rv"><h2 id="h-en">What other lawyers say</h2><p>Many of my cases come through other lawyers. These are the people who see my work up close.</p></div>
-    <div class="qg">
-      <figure class="qc w rv"><blockquote>“Damian is extremely knowledgeable, a determined and skilful advocate. Act fast to make sure he is on your team, for fear he turns up on the other side.”</blockquote><cite>Partner, regional law firm</cite></figure>
-      <figure class="qc rv"><blockquote>“Very strong tactical acumen, coupled with a skilful and no-nonsense style.”</blockquote><cite>Partner, national law firm</cite></figure>
-      <figure class="qc rv"><blockquote>“He sees the wider dimensions of sensitive, high-profile litigation without losing sight of the case.”</blockquote><cite>Senior Partner, City law firm</cite></figure>
-      <figure class="qc rv"><blockquote>“His ability to steer very complex cases and difficult witnesses in the right direction, whilst keeping cool.”</blockquote><cite>Senior Partner, law firm</cite></figure>
-      <figure class="qc rv"><blockquote>“At the top of my list when it comes to instructing counsel for employment tribunal work.”</blockquote><cite>Solicitor, City law firm</cite></figure>
+<section class="chk" id="deadline" aria-labelledby="h-ck">
+  <div class="wrap g">
+    <div class="l rv"><h2 id="h-ck">Check your time limit</h2><p>Since 1 October 2026, most Employment Tribunal claims must be started within six months, less one day, of the act complained of or the date of dismissal. For problems before 1 October 2026, the previous three-month limit is likely to apply. Enter the date to see your usual deadline.</p></div>
+    <div class="tool rv d1">
+      <label for="evd">When did the problem happen, or when were you dismissed?</label>
+      <div class="row"><input type="date" id="evd"><button class="btn" type="button" id="evb">Check my deadline <span class="ar">→</span></button></div>
+      <div id="evo" aria-live="polite"></div>
+      <p class="fine">A guide only, not legal advice. Notifying ACAS pauses the clock during early conciliation, and some claims have different limits. <a href="https://www.acas.org.uk/notify/start" target="_blank" rel="noopener">Notify ACAS ↗</a></p>
     </div>
   </div>
 </section>
@@ -256,8 +310,8 @@ nav.main{display:flex;align-items:center;gap:4px}
 .fx h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1}
 .fx .intro p{margin-top:14px;color:var(--ink-2)}
 .fx .intro a{display:inline-flex;margin-top:18px;font-weight:600;color:var(--blue);text-underline-offset:4px}
-.file{border:1px solid var(--line);border-radius:6px;background:#fff;margin-bottom:10px;transition:border-color .3s}
-.file.open,.file:hover{border-color:#C9D6E6}
+.file{border:1px solid var(--line);border-radius:8px;background:#fff;margin-bottom:10px;transition:border-color .3s,box-shadow .3s}
+.file.open,.file:hover{border-color:var(--sky-2);box-shadow:0 16px 36px -28px rgba(14,39,71,.45)}
 .file button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) 40px;gap:16px;align-items:center;width:100%;padding:20px 22px;cursor:pointer}
 .file button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 .file .t{font-size:13px;color:var(--blue-2);font-weight:600}
@@ -267,113 +321,113 @@ nav.main{display:flex;align-items:center;gap:4px}
 .file .bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
 .file.open .bd{grid-template-rows:1fr}.file .bd>div{overflow:hidden}
 .file p{padding:0 22px 20px;color:var(--ink-2);font-size:15.5px}
-.qa{margin-top:28px;border-top:1px solid var(--line)}
+.qa{border-top:1px solid var(--line)}
 .qa details{border-bottom:1px solid var(--line)}
-.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px;padding:12px 0;font:400 20px var(--serif);color:var(--navy)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px;padding:12px 0;font:400 20px var(--serif);color:var(--navy);transition:color .2s}
+.qa summary:hover{color:var(--blue)}
 .qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"+";flex:none;font:400 22px var(--sans);color:var(--blue);transition:transform .3s}
-.qa details[open] summary::after{transform:rotate(45deg)}
-.qa details p{padding:0 40px 18px 0;color:var(--ink-2);font-size:15.5px}
-@media(max-width:860px){.fx{grid-template-columns:1fr}}
+.qa summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;background:var(--sky);display:grid;place-items:center;font:400 20px var(--sans);color:var(--blue);transition:transform .3s,background .3s,color .3s}
+.qa details[open] summary::after{transform:rotate(45deg);background:var(--blue);color:#fff}
+.qa details p{padding:0 48px 18px 0;color:var(--ink-2);font-size:15.5px}
+@media(max-width:860px){.fx{grid-template-columns:1fr}.qa details p{padding-right:0}}
 </style>
 <section class="sec tint" id="cases" aria-labelledby="h-cf">
   <div class="wrap fx">
     <div class="intro rv"><h2 id="h-cf">Selected cases</h2><p>Matters I have argued, described in general terms to protect client confidentiality. Open a file to see the issues.</p><p style="font-size:13.5px">Sample matters for design purposes; final selection and wording to be approved.</p><a href="#">View all cases →</a></div>
-    <div class="rv" id="files"></div>
+    <div class="rv d1" id="files"></div>
   </div>
 </section>
 
 <section class="sec" id="faq" aria-labelledby="h-fq">
   <div class="wrap fx">
     <div class="intro rv"><h2 id="h-fq">Working with me</h2><p>The questions clients ask first.</p></div>
-    <div class="qa rv" id="qa" style="margin-top:0"></div>
+    <div class="qa rv d1" id="qa"></div>
   </div>
 </section>
 
 <style>
 .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.post{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:24px 22px;transition:border-color .3s,transform .4s var(--ease)}
-.post:hover{border-color:#C9D6E6;transform:translateY(-3px)}
+.post{position:relative;display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:24px 22px;background:#fff;overflow:hidden;transition:border-color .3s,transform .4s var(--ease),box-shadow .4s}
+.post::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--blue),var(--bright));transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.post:hover::before{transform:scaleX(1)}
+.post:hover{border-color:var(--sky-2);transform:translateY(-4px);box-shadow:0 22px 44px -30px rgba(14,39,71,.45)}
 .post .d{font-size:13.5px;color:var(--ink-2)}
 .post h3{margin-top:10px;font-size:21px;line-height:1.25;transition:color .25s}
 .post:hover h3{color:var(--blue)}
 .post .r{margin-top:auto;padding-top:18px;font-weight:600;font-size:14.5px;color:var(--blue)}
 @media(max-width:900px){.posts{grid-template-columns:1fr}}
-.limit{margin-top:clamp(56px,7vw,84px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:6px;padding:clamp(22px,3vw,34px)}
-.limit .big{font:400 54px/1 var(--serif);color:var(--navy);text-align:center}
-.limit .big small{display:block;font:500 13px var(--sans);color:var(--ink-2);margin-top:6px}
-.limit h3{font-size:22px}
-.limit p{margin-top:8px;color:var(--ink-2);font-size:15.5px;max-width:52em}
-.limit .ln{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:12px;font-size:14.5px;font-weight:600}
-.limit .ln a{color:var(--blue);text-underline-offset:4px}
-@media(max-width:620px){.limit{grid-template-columns:1fr}.limit .big{text-align:left}}
 </style>
-<section class="sec" id="insights" aria-labelledby="h-in" style="padding-top:0">
+<section class="sec tint" id="insights" aria-labelledby="h-in">
   <div class="wrap">
     <div class="head rv"><h2 id="h-in">Latest articles</h2><p>I write regularly on the issues my clients face. New articles every few weeks.</p></div>
     <div class="posts" id="posts"></div>
-    <div class="limit rv">
-      <div class="big">6<small>months</small></div>
-      <div><h3>Important: time limits have changed</h3><p>Since 1 October 2026, most Employment Tribunal claims must be started within six months of the act complained of or the date of dismissal. If the problem happened before 1 October 2026, the previous three-month limit may still apply. You must notify ACAS before you can make a claim, and the clock pauses during early conciliation. It is your responsibility to make sure your claim is filed on time, whether or not I act for you.</p>
-      <div class="ln"><a href="https://www.acas.org.uk/notify/start" target="_blank" rel="noopener">Notify ACAS ↗</a><a href="https://www.acas.org.uk/early-conciliation" target="_blank" rel="noopener">How early conciliation works ↗</a></div></div>
-    </div>
   </div>
 </section>
 
 <style>
-.consult{background:var(--sky)}
-.consult .g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start;padding-block:clamp(60px,7vw,100px)}
-.consult h2{font-size:clamp(32px,3.8vw,50px);line-height:1.08}
-.consult .l p{margin-top:16px;color:var(--ink-2);max-width:30em}
-.consult .l .c{margin-top:24px;display:grid;gap:4px;font-weight:600;color:var(--navy)}
-.consult .l .c span+span{font-weight:400;color:var(--ink-2)}
-.book{background:#fff;border-radius:8px;padding:clamp(22px,3vw,34px);box-shadow:0 30px 70px -40px rgba(14,39,71,.5)}
-.bars{display:flex;gap:6px;margin-bottom:20px}.bars i{flex:1;height:3px;border-radius:2px;background:var(--line)}.bars i.on{background:var(--blue)}
+.contact{background:linear-gradient(180deg,var(--sky) 0%,var(--mist) 100%)}
+.contact .g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start;padding-block:clamp(60px,7vw,100px)}
+.contact h2{font-size:clamp(32px,3.8vw,50px);line-height:1.08}
+.contact .l>p{margin-top:16px;color:var(--ink-2);max-width:32em}
+.contact .l>p strong{color:var(--navy)}
+.alt{margin-top:24px;border-radius:8px;background:#fff;border:1px solid var(--line);padding:20px 22px}
+.alt h3{font-size:19px}
+.alt p{margin-top:6px;font-size:15px;color:var(--ink-2)}
+.alt ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
+.alt a{color:var(--blue);font-weight:600;text-underline-offset:4px}
+.book{background:#fff;border-radius:10px;padding:clamp(22px,3vw,34px);box-shadow:0 30px 70px -40px rgba(14,39,71,.5)}
+.bars{display:flex;gap:6px;margin-bottom:20px}.bars i{flex:1;height:3px;border-radius:2px;background:var(--line);transition:background .3s}.bars i.on{background:var(--blue)}
 .book .k{font-size:13.5px;color:var(--blue-2);font-weight:600}
 .book h3{margin-top:6px;font-size:clamp(22px,2.2vw,28px);line-height:1.2}
 .book .h{margin-top:6px;color:var(--ink-2);font-size:15px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.chip{min-height:46px;padding:10px 16px;border:1px solid var(--line);border-radius:4px;background:#fff;font:500 15px var(--sans);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s,color .2s}
-.chip:hover{border-color:var(--blue)}.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:18px}
-.day{min-height:60px;padding:8px 4px;border:1px solid var(--line);border-radius:4px;background:#fff;font:500 14px/1.3 var(--sans);color:var(--ink);cursor:pointer;text-align:center}
-.day small{display:block;font-size:12px;color:var(--ink-2)}
-.day:hover{border-color:var(--blue)}.day[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}.day[aria-pressed=true] small{color:#9EBCE2}
-.times{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+.chip{min-height:46px;padding:10px 16px;border:1px solid var(--line);border-radius:4px;background:#fff;font:500 15px var(--sans);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s,color .2s,transform .2s}
+.chip:hover{border-color:var(--blue);transform:translateY(-1px)}.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .fl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.fl .f{grid-column:1/-1}
 .fl label{display:block;font-size:13.5px;font-weight:600;margin-bottom:5px}
-.fl input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:4px;font:16px var(--sans);color:var(--ink)}
+.fl label b{color:#A12B2B}
+.fl input,.fl textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:4px;font:16px var(--sans);color:var(--ink);background:#fff}
+.fl textarea{min-height:92px;resize:vertical}
 .cons{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink-2)}
 .qn{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px}
 .qn .bk{background:none;border:0;font:500 15px var(--sans);color:var(--ink-2);cursor:pointer;min-height:44px}
 .err{color:#A12B2B;font-size:14px;margin-top:10px}
 .urg{margin-top:16px;padding:14px 16px;background:#FDF2F2;border-left:3px solid #A12B2B;border-radius:3px;font-size:15px}
 .tk{width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:22px;margin-bottom:12px}
-.slot{margin-top:16px;padding:14px 18px;border:1px solid var(--navy);border-radius:4px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center}
-.slot b{font:400 20px var(--serif);color:var(--navy)}
 .lb{margin-top:14px;padding:12px 14px;background:var(--mist);border-radius:4px;font-size:14px;color:var(--ink-2)}.lb a{color:var(--blue)}
 .mail{margin-top:16px;border:1px dashed var(--ink-2);border-radius:4px}
 .mail .hd{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--ink-2)}
 .mail pre{margin:0;padding:14px;font:12.5px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
 .fit{padding:2px 8px;border-radius:3px;font-weight:600}.fit.g{background:#E5F3EA;color:#1F6B3A}.fit.r{background:#F5EEDB;color:#7A5A12}
-@media(max-width:860px){.consult .g{grid-template-columns:1fr}}
-@media(max-width:560px){.fl{grid-template-columns:1fr}.times{grid-template-columns:1fr 1fr}.days{grid-template-columns:repeat(5,minmax(56px,1fr));overflow-x:auto}}
+@media(max-width:860px){.contact .g{grid-template-columns:1fr}}
+@media(max-width:560px){.fl{grid-template-columns:1fr}}
 footer{background:var(--navy);color:#C3CEDC;font-size:14.5px;padding-block:60px 34px}
 .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
 footer h4{margin:0 0 12px;color:#fff;font:600 14px var(--sans)}
 footer ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
-footer .logo b{color:#fff}footer .logo small{color:#9EBCE2}
+footer .logo svg{height:58px}
 .reg{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:grid;grid-template-columns:2fr 1fr;gap:28px;font-size:13px;line-height:1.65}
 .reg i{display:block;margin-top:6px;color:#9EBCE2}.reg .c{text-align:right}
 @media(max-width:820px){.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}.reg{grid-template-columns:1fr}.reg .c{text-align:left}}
 .mbar{display:none}
 @media(max-width:700px){.mbar{display:grid;grid-template-columns:1fr 1.6fr;gap:8px;position:fixed;inset:auto 0 0;z-index:90;background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .4s var(--ease)}.mbar.show{transform:none}.mbar .btn{justify-content:center}footer{padding-bottom:110px}}
 </style>
-<section class="consult" id="consult" aria-labelledby="h-co">
+<section class="contact" id="contact" aria-labelledby="h-co">
   <div class="wrap g">
-    <div class="l rv"><h2 id="h-co">Request a consultation</h2><p>Four quick questions, then choose when I should call you. Everything you share is confidential.</p><div class="c"><span>0333 242 3851</span><span>enquiry@natemplaw.co.uk</span></div></div>
-    <div class="book rv" id="book" aria-live="polite"></div>
+    <div class="l rv">
+      <h2 id="h-co">Request contact</h2>
+      <p>I take on a <strong>small number of complex, high-value cases</strong>, and my fees reflect the level of work involved. Most of my clients are senior professionals, or have legal expenses insurance that helps with fees.</p>
+      <p>Answer four quick questions and leave your email and mobile number. Everything you share is confidential.</p>
+      <div class="alt">
+        <h3>Not sure I am the right fit?</h3>
+        <p>If your budget is more limited, my colleagues at Nationwide Employment Lawyers act for professionals in the same areas of law.</p>
+        <ul><li><a href="#">Nationwide Employment Lawyers →</a></li></ul>
+        <p style="margin-top:14px">If you have very little money available, free advice is available from:</p>
+        <ul><li><a href="https://www.acas.org.uk/" target="_blank" rel="noopener">ACAS ↗</a></li><li><a href="https://www.citizensadvice.org.uk/work/" target="_blank" rel="noopener">Citizens Advice ↗</a></li><li><a href="https://www.lawworks.org.uk/" target="_blank" rel="noopener">LawWorks free legal advice clinics ↗</a></li></ul>
+      </div>
+    </div>
+    <div class="book rv d1" id="book" aria-live="polite"></div>
   </div>
 </section>
 </main>
@@ -381,7 +435,7 @@ footer .logo b{color:#fff}footer .logo small{color:#9EBCE2}
 <footer>
   <div class="wrap">
     <div class="fg">
-      <div><span class="logo"><b>Damian McCarthy</b><small>Senior Advocate · Employment Tribunal</small></span><p style="margin-top:16px;max-width:26em">Whistleblowing and discrimination claims for employees. Central London, meetings by appointment, clients across England and Wales.</p></div>
+      <div><span class="logo"><svg viewBox="0 0 236 64" aria-hidden="true"><rect width="236" height="64" rx="2" fill="#163A66"/><rect width="6" height="64" fill="#5B9BD5"/><text x="20" y="31" fill="#fff" font-family="Hanken Grotesk,Arial,sans-serif" font-size="22" font-weight="500">Damian McCarthy</text><text x="20" y="50" fill="#9EC3EA" font-family="Hanken Grotesk,Arial,sans-serif" font-size="13" font-weight="500">Employment Law</text></svg></span><p style="margin-top:16px;max-width:26em">Whistleblowing and discrimination claims for employees. Central London, meetings by appointment, clients across England and Wales.</p></div>
       <div><h4>Expertise</h4><ul id="fexp"></ul></div>
       <div><h4>About</h4><ul><li><a href="#">Senior Advocate explained</a></li><li><a href="#">Profile</a></li><li><a href="#">Cases</a></li><li><a href="#">Fees</a></li></ul></div>
       <div><h4>Contact</h4><ul><li>0333 242 3851</li><li>enquiry@natemplaw.co.uk</li><li><a href="#">Nationwide Employment Lawyers</a></li></ul></div>
@@ -392,7 +446,7 @@ footer .logo b{color:#fff}footer .logo small{color:#9EBCE2}
     </div>
   </div>
 </footer>
-<div class="mbar" id="mbar"><a class="btn ghost" href="tel:03332423851">Call</a><a class="btn" href="#consult">Request a consultation</a></div>
+<div class="mbar" id="mbar"><a class="btn ghost" href="tel:03332423851">Call</a><a class="btn" href="#contact">Request contact</a></div>
 
 <script>
 {
@@ -415,9 +469,9 @@ const FILES=[['Whistleblowing · Professional services','Senior professional <i>
 ['Whistleblowing · Multinational','Senior manager <i>v</i> multinational group','Concerns about a fraud of several hundred million pounds, followed by detriment and dismissal.'],
 ['Discrimination · Media','Broadcaster <i>v</i> national broadcaster','An age discrimination dispute that attracted national media attention.']];
 const FAQ=[['Will you be at my hearing?','Yes. I will be the one presenting your case and cross-examining your employer’s witnesses. You will not meet a new barrister the week before trial.'],
-['How quickly can we speak?','Usually within one working day. Choose a callback time below and I will call you then. If your time limit is close, call 0333 242 3851 straight away.'],
+['What will it cost?','Fees are agreed in writing before any work starts, with an estimate for each stage. Because I take on complex, high-value cases, my fees reflect the level of work involved. Legal expenses insurance can help.'],
 ['Do you work with legal expenses insurers?','Yes. Many professionals have cover through a home or bank policy without realising it. I will help you check, and work with your insurer directly.'],
-['What will it cost?','Fees are agreed in writing before any work starts, with a clear estimate for each stage. Because I take on complex, high-value cases, fees reflect the level of work involved.'],
+['How quickly will you contact me?','Usually within one working day, by email or mobile. If your time limit is close, call 0333 242 3851 straight away.'],
 ['Will my employer know I have contacted you?','No. Everything you tell me is confidential. Many of my clients are still employed when we first speak.']];
 
 /* menus (inner pages are inert in the preview) */
@@ -429,15 +483,15 @@ const MENU=[
  {t:'Cases',href:'#'},
  {t:'Insights',items:POSTS.map(p=>[p[1],p[0]]).concat([['All articles','']])},
  {t:'Fees',href:'#'}];
-const lk=i=>`<a href="#"><b>${esc(i[0])}</b>${i[1]?`<span>${esc(i[1])}</span>`:''}</a>`;
-$('#mainnav').innerHTML=MENU.map((m,k)=>m.href?`<a class="nb" href="#">${m.t}</a>`:`<div class="dd"><button class="nb" type="button" aria-expanded="false" aria-controls="p${k}">${m.t} ${chev}</button><div class="panel${m.items.length>5?' wide':''}" id="p${k}"><div class="grid">${m.items.map(lk).join('')}</div></div></div>`).join('')+'<a class="btn sm" href="#consult" style="margin-left:8px">Request a consultation <span class="ar">→</span></a>';
+const lk=i=>`<a href="#"><i aria-hidden="true">${esc(i[0][0])}</i><span style="margin:0"><b>${esc(i[0])}</b>${i[1]?`<span>${esc(i[1])}</span>`:''}</span></a>`;
+$('#mainnav').innerHTML=MENU.map((m,k)=>m.href?`<a class="nb" href="#">${m.t}</a>`:`<div class="dd"><button class="nb" type="button" aria-expanded="false" aria-controls="p${k}">${m.t} ${chev}</button><div class="panel" id="p${k}"><div class="grid">${m.items.map(lk).join('')}</div></div></div>`).join('')+'<a class="btn sm" href="#contact" style="margin-left:10px">Request contact <span class="ar">→</span></a>';
 $('#drawnav').innerHTML=MENU.map(m=>m.href?`<a class="lk" href="#">${m.t}</a>`:`<details><summary>${m.t}</summary><div>${m.items.map(i=>`<a href="#">${esc(i[0])}</a>`).join('')}</div></details>`).join('');
 const dds=$$('.dd'),fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const close=()=>dds.forEach(d=>{d.classList.remove('open');$('.nb',d).setAttribute('aria-expanded','false')});
 dds.forEach(d=>{const b=$('.nb',d);let t,at=0;
  const open=()=>{if(!d.classList.contains('open')){close();d.classList.add('open');b.setAttribute('aria-expanded','true');at=Date.now()}};
  b.addEventListener('click',()=>{if(d.classList.contains('open')&&Date.now()-at>500)close();else open()});
- if(fine){d.addEventListener('mouseenter',()=>{clearTimeout(t);open()});d.addEventListener('mouseleave',()=>{t=setTimeout(close,180)})}});
+ if(fine){d.addEventListener('mouseenter',()=>{clearTimeout(t);open()});d.addEventListener('mouseleave',()=>{t=setTimeout(()=>{d.classList.remove('open');b.setAttribute('aria-expanded','false')},180)})}});
 document.addEventListener('click',e=>{if(!e.target.closest('.dd'))close();const a=e.target.closest('a[href="#"]');if(a){e.preventDefault();close()}});
 const dr=$('#drawer'),bu=$('#burger');
 bu.addEventListener('click',()=>{dr.hidden=false;bu.setAttribute('aria-expanded','true');$('#dclose').focus()});
@@ -447,56 +501,68 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!dr.hidden)shut(
 
 /* content */
 $('#fexp').innerHTML=EXP.map(e=>`<li><a href="#">${e}</a></li>`).join('');
-$('#posts').innerHTML=POSTS.map(p=>`<a class="post rv" href="#"><span class="d">${p[0]}</span><h3>${esc(p[1])}</h3><span class="r">Read the article →</span></a>`).join('');
+$('#posts').innerHTML=POSTS.map((p,i)=>`<a class="post rv${i?' d'+i:''}" href="#"><span class="d">${p[0]}</span><h3>${esc(p[1])}</h3><span class="r">Read the article →</span></a>`).join('');
 $('#track').innerHTML=STAGES.map((s,i)=>`<article class="st"><span class="n">${i+1}</span><span class="w">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p><span class="me">${s[3]}</span></article>`).join('');
 $('#files').innerHTML=FILES.map((f,i)=>`<div class="file${i?'':' open'}"><button type="button" aria-expanded="${!i}"><span><span class="t">${f[0]}</span><h3>${f[1]}</h3></span><span class="pl" aria-hidden="true">+</span></button><div class="bd"><div><p>${f[2]}</p></div></div></div>`).join('');
 $$('.file button').forEach(b=>b.addEventListener('click',()=>{const f=b.parentNode,o=!f.classList.contains('open');f.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}));
 $('#qa').innerHTML=FAQ.map((q,i)=>`<details${i?'':' open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
 
 /* case stages scroller */
-const tr=$('#track'),cnt=$('#cnt');
-const cur=()=>{const w=tr.firstElementChild.offsetWidth+16;return Math.round(tr.scrollLeft/w)};
-const go=d=>{const w=tr.firstElementChild.offsetWidth+16;tr.scrollTo({left:Math.max(0,(cur()+d))*w,behavior:reduce?'auto':'smooth'})};
+const tr=$('#track'),cnt=$('#cnt'),pbar=$('#pbar');
+const step=()=>tr.firstElementChild.offsetWidth+16;
+const cur=()=>Math.round(tr.scrollLeft/step());
+const go=d=>tr.scrollTo({left:Math.max(0,cur()+d)*step(),behavior:reduce?'auto':'smooth'});
 $('#prv').addEventListener('click',()=>go(-1));$('#nxt').addEventListener('click',()=>go(1));
 tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
-tr.addEventListener('scroll',()=>{cnt.textContent=`Stage ${Math.min(STAGES.length,cur()+1)} of ${STAGES.length}`},{passive:true});
+const upd=()=>{const max=tr.scrollWidth-tr.clientWidth,k=max>0?tr.scrollLeft/max:1,n=Math.min(STAGES.length,cur()+1);cnt.textContent=`Stage ${k>.98?STAGES.length:n} of ${STAGES.length}`;pbar.style.width=(12.5+k*87.5)+'%'};
+tr.addEventListener('scroll',upd,{passive:true});
 
-/* header, preview bar, reveal */
-const hdr=$('#hdr'),mbar=$('#mbar');
-const onS=()=>{hdr.classList.toggle('scrolled',scrollY>8);mbar.classList.toggle('show',scrollY>500)};
+/* deadline checker */
+const addM=(d,m)=>{const y=d.getFullYear(),mo=d.getMonth()+m,day=d.getDate(),last=new Date(y,mo+1,0).getDate();return new Date(y,mo,Math.min(day,last))};
+const today=()=>{const t=new Date();t.setHours(0,0,0,0);return t};
+const evd=$('#evd'),evo=$('#evo');
+{const t=today(),p=n=>String(n).padStart(2,'0');evd.max=`${t.getFullYear()}-${p(t.getMonth()+1)}-${p(t.getDate())}`}
+$('#evb').addEventListener('click',()=>{
+ if(!evd.value){evo.innerHTML='<div class="out"><p style="margin:0">Please choose a date first.</p></div>';return}
+ const [y,m,d]=evd.value.split('-').map(Number),ev=new Date(y,m-1,d),t=today();
+ if(ev>t){evo.innerHTML='<div class="out"><p style="margin:0">Please choose a date that has already happened.</p></div>';return}
+ const six=ev>=new Date(2026,9,1),dl=addM(ev,six?6:3);dl.setDate(dl.getDate()-1);
+ const left=Math.round((dl-t)/864e5),fmt=dl.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ const cls=left<0?'bad':left<=30?'warn':'';
+ const msg=left<0?'This deadline appears to have passed. Some claims have exceptions, so contact ACAS and call 0333 242 3851 today.':left<=30?'Your deadline is close. Notify ACAS now and request contact today.':'You have time, but do not wait: notify ACAS early, as it is a required first step.';
+ evo.innerHTML=`<div class="out ${cls}"><span class="lbl">Your usual deadline (${six?'six-month':'three-month'} limit)</span><div class="dl">${fmt}</div><span class="days">${left<0?Math.abs(left)+' days ago':left===0?'Today':left+' days left'}</span><p>${msg}</p></div>`;
+});
+
+/* header, preview bar, hero parallax, reveal */
+const hdr=$('#hdr'),mbar=$('#mbar'),hero=$('.hero');
+const onS=()=>{const y=scrollY;hdr.classList.toggle('scrolled',y>8);mbar.classList.toggle('show',y>500);if(!reduce)hero.style.setProperty('--sp',Math.min(1,y/hero.offsetHeight).toFixed(3))};
 addEventListener('scroll',onS,{passive:true});onS();
 $('#pvx').addEventListener('click',()=>$('#pv').hidden=true);
 if('IntersectionObserver' in window&&!reduce){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{threshold:.12});
  $$('.rv').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.92){el.classList.add('pre');io.observe(el)}})}
 
-/* consultation booking */
+/* request contact */
 const book=$('#book');let A={},stp=0;
 const Q=[{k:'topic',t:'What is your matter mainly about?',o:EXP.concat(['Not sure'])},
  {k:'earnings',t:'Roughly what are your annual earnings?',h:'Including bonus. This helps me understand the value of your claim, and stays confidential.',o:['Under £70k','£70k to £100k','£100k to £150k','Over £150k','Prefer not to say']},
  {k:'insurance',t:'Do you have legal expenses insurance?',h:'Often included in home insurance or bank packages.',o:['Yes','No','Not sure, help me check']},
  {k:'when',t:'When did the main event happen?',h:'Time limits for most claims run from this date.',o:['In the last 2 months','2 to 4 months ago','4 to 6 months ago','Over 6 months ago']}];
-const TIMES=['9:00','12:30','17:30','19:00'];
-const days=()=>{const o=[],d=new Date();d.setHours(12,0,0,0);while(o.length<5){d.setDate(d.getDate()+1);const w=d.getDay();if(w>0&&w<6)o.push(new Date(d))}return o};
-const bars=n=>'<div class="bars" aria-hidden="true">'+[0,1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')+'</div>';
+const bars=n=>'<div class="bars" aria-hidden="true">'+[0,1,2,3,4].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')+'</div>';
 function rb(){
  let h='';
- if(stp<Q.length){const q=Q[stp];h=bars(stp)+`<span class="k">Question ${stp+1} of 4</span><h3>${q.t}</h3>${q.h?`<p class="h">${q.h}</p>`:''}<div class="chips">${q.o.map(o=>`<button type="button" class="chip" aria-pressed="${A[q.k]===o}">${o}</button>`).join('')}</div><div class="qn">${stp?'<button type="button" class="bk" id="bb">← Back</button>':'<span class="h" style="margin:0">Confidential. Nothing is shared with your employer.</span>'}</div>`}
- else if(stp===4){h=bars(4)+`<span class="k">Choose a callback</span><h3>When should I call you?</h3><p class="h">UK time. I will call at the time you choose.</p><div class="days">${days().map(d=>{const full=d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});return `<button type="button" class="day" data-v="${full}" aria-pressed="${A.day===full}"><small>${d.toLocaleDateString('en-GB',{weekday:'short'})}</small>${d.toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</button>`}).join('')}</div><div class="times">${TIMES.map(t=>`<button type="button" class="chip" data-t="${t}" aria-pressed="${A.time===t}">${t}</button>`).join('')}</div><p class="err" id="er" hidden>Please choose a day and a time.</p><div class="qn"><button type="button" class="bk" id="bb">← Back</button><button type="button" class="btn" id="bn">Continue <span class="ar">→</span></button></div>`}
- else if(stp===5){h=bars(5)+`<span class="k">Your details</span><h3>Where can I reach you?</h3><form id="bf" novalidate><div class="fl"><div><label for="bfn">Full name</label><input id="bfn" autocomplete="name"></div><div><label for="bfp">Phone</label><input id="bfp" type="tel" autocomplete="tel"></div><div class="f"><label for="bfe">Email</label><input id="bfe" type="email" autocomplete="email"></div><label class="cons f" for="bfc"><input id="bfc" type="checkbox"> <span>I agree to my information being used to respond to my enquiry, in line with the Privacy notice.</span></label></div><p class="err" id="er" hidden>Please add your name, phone, a valid email and tick the consent box.</p><div class="qn"><button type="button" class="bk" id="bb">← Back</button><button type="submit" class="btn">Confirm callback <span class="ar">→</span></button></div></form>`}
+ if(stp<Q.length){const q=Q[stp];h=bars(stp)+`<span class="k">Question ${stp+1} of 5</span><h3>${q.t}</h3>${q.h?`<p class="h">${q.h}</p>`:''}<div class="chips">${q.o.map(o=>`<button type="button" class="chip" aria-pressed="${A[q.k]===o}">${o}</button>`).join('')}</div><div class="qn">${stp?'<button type="button" class="bk" id="bb">← Back</button>':'<span class="h" style="margin:0">Confidential. Nothing is shared with your employer.</span>'}</div>`}
+ else if(stp===Q.length){h=bars(4)+`<span class="k">Question 5 of 5</span><h3>How can I contact you?</h3><p class="h">I will contact you by email or mobile, usually within one working day.</p><form id="bf" novalidate><div class="fl"><div class="f"><label for="bfn">Full name <b>*</b></label><input id="bfn" autocomplete="name"></div><div><label for="bfe">Email <b>*</b></label><input id="bfe" type="email" autocomplete="email"></div><div><label for="bfp">Mobile number <b>*</b></label><input id="bfp" type="tel" autocomplete="tel"></div><div class="f"><label for="bfs">Briefly, what has happened? (optional)</label><textarea id="bfs" maxlength="600"></textarea></div><label class="cons f" for="bfc"><input id="bfc" type="checkbox"> <span>I agree to my information being used to respond to my enquiry, in line with the Privacy notice.</span></label></div><p class="err" id="er" hidden>Please add your name, a valid email, your mobile number and tick the consent box.</p><div class="qn"><button type="button" class="bk" id="bb">← Back</button><button type="submit" class="btn">Request contact <span class="ar">→</span></button></div></form>`}
  else{const hi=['£100k to £150k','Over £150k'].includes(A.earnings),ins=A.insurance==='Yes'||A.insurance==='Not sure, help me check',good=hi||ins,urgent=A.when!=='In the last 2 months',first=esc(A.name.split(' ')[0]);
-  h=good?`<div class="tk" aria-hidden="true">✓</div><h3>Thank you, ${first}. Your callback is booked.</h3>`:`<h3>Thank you, ${first}.</h3><p class="h">I take on a very limited number of cases, so I may not be the right fit for your matter. My colleagues at Nationwide Employment Lawyers act for professionals in the same areas of law, and we will pass your request to them if they can help.</p>`;
-  h+=`<div class="slot"><div><span class="h" style="margin:0">${good?'Callback':'Requested time'}</span><br><b>${esc(A.day)} · ${esc(A.time)}</b></div><span class="h" style="margin:0">${esc(A.phone)}</span></div>`;
-  if(urgent)h+='<div class="urg"><b>Your time limit may be close, or may have passed.</b> Problems before 1 October 2026 usually have a three-month limit. Notify ACAS now and call 0333 242 3851 today rather than waiting for the callback.</div>';
+  h=good?`<div class="tk" aria-hidden="true">✓</div><h3>Thank you, ${first}. I have your request.</h3><p class="h">I will contact you by email or mobile, usually within one working day.</p>`
+   :`<h3>Thank you, ${first}.</h3><p class="h">I take on a very limited number of cases, so I may not be the right fit for your matter. My colleagues at <a href="#" style="color:var(--blue)">Nationwide Employment Lawyers</a> act for professionals in the same areas of law, and your request will be passed to them if they can help. Free advice is also available from <a href="https://www.acas.org.uk/" target="_blank" rel="noopener" style="color:var(--blue)">ACAS</a> and <a href="https://www.citizensadvice.org.uk/work/" target="_blank" rel="noopener" style="color:var(--blue)">Citizens Advice</a>.</p>`;
+  if(urgent)h+='<div class="urg"><b>Your time limit may be close, or may have passed.</b> Problems before 1 October 2026 usually have a three-month limit. Notify ACAS now and call 0333 242 3851 today.</div>';
   h+='<div class="lb">Most claims must now be started within six months, or three months if the problem happened before 1 October 2026, and ACAS must be notified first. <a href="https://www.acas.org.uk/notify/start" target="_blank" rel="noopener">Notify ACAS ↗</a></div>';
-  const body=[['Topic',A.topic],['Earnings',A.earnings],['Insurance',A.insurance],['Key date',A.when+(urgent?'  (time limit risk)':'')],['',''],['Name',A.name],['Phone',A.phone],['Email',A.email]].map(r=>r[0]?(r[0]+':').padEnd(11)+r[1]:'').join('\n');
-  h+=`<div class="mail"><div class="hd"><span><b>Demo only:</b> what Damian receives</span><span class="fit ${good?'g':'r'}">${good?'Good fit':'Refer to NEL'}</span></div><div class="hd" style="color:var(--ink)">Callback: ${esc(A.day)} at ${esc(A.time)}</div><pre>${esc(body)}</pre></div><div class="qn"><button type="button" class="bk" id="ag">Start again</button></div>`}
+  const body=[['Topic',A.topic],['Earnings',A.earnings],['Insurance',A.insurance],['Key date',A.when+(urgent?'  (time limit risk)':'')],['',''],['Name',A.name],['Email',A.email],['Mobile',A.phone]].map(r=>r[0]?(r[0]+':').padEnd(11)+r[1]:'').join('\n')+'\n\nSummary:\n'+(A.summary||'(none given)');
+  h+=`<div class="mail"><div class="hd"><span><b>Demo only:</b> what Damian receives</span><span class="fit ${good?'g':'r'}">${good?'Good fit':'Refer to NEL'}</span></div><pre>${esc(body)}</pre></div><div class="qn"><button type="button" class="bk" id="ag">Start again</button></div>`}
  book.innerHTML=h;
  const bb=$('#bb',book);bb&&bb.addEventListener('click',()=>{stp--;rb()});
  if(stp<Q.length)$$('.chip',book).forEach(c=>c.addEventListener('click',()=>{A[Q[stp].k]=c.textContent;$$('.chip',book).forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed','true');setTimeout(()=>{stp++;rb()},180)}));
- if(stp===4){$$('.day',book).forEach(d=>d.addEventListener('click',()=>{A.day=d.dataset.v;$$('.day',book).forEach(x=>x.setAttribute('aria-pressed','false'));d.setAttribute('aria-pressed','true')}));
-  $$('[data-t]',book).forEach(c=>c.addEventListener('click',()=>{A.time=c.dataset.t;$$('[data-t]',book).forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed','true')}));
-  $('#bn',book).addEventListener('click',()=>{if(!A.day||!A.time){$('#er',book).hidden=false;return}stp++;rb()})}
- if(stp===5)$('#bf',book).addEventListener('submit',e=>{e.preventDefault();const n=$('#bfn').value.trim(),p=$('#bfp').value.trim(),em=$('#bfe').value.trim();if(!(n&&p&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)&&$('#bfc').checked)){$('#er',book).hidden=false;return}Object.assign(A,{name:n,phone:p,email:em});stp++;rb()});
+ if(stp===Q.length)$('#bf',book).addEventListener('submit',e=>{e.preventDefault();const n=$('#bfn').value.trim(),p=$('#bfp').value.trim(),em=$('#bfe').value.trim();if(!(n&&p.replace(/\D/g,'').length>=10&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)&&$('#bfc').checked)){$('#er',book).hidden=false;return}Object.assign(A,{name:n,phone:p,email:em,summary:$('#bfs').value.trim()});stp++;rb()});
  const ag=$('#ag',book);ag&&ag.addEventListener('click',()=>{A={};stp=0;rb()});
 }
 rb();
