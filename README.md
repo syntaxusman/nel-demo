@@ -1,6 +1,6 @@
 # Design preview: NEL and Damian McCarthy homepages
 
-Client review demo prepared by Design Ally Ltd. **Revision 2** (21 December 2026), made after the client's second round of feedback (15 to 16 December). This is the final design round for the homepages.
+Client review demo prepared by Design Ally Ltd. **Revision 2** (21 December 2026), with **Revision 3** for Damian's site (23 December 2026), made after the client's second round of feedback (15 to 16 December). This is the final design round for the homepages.
 
 | Folder | Site | Test link |
 | --- | --- | --- |
@@ -24,6 +24,20 @@ Each folder is a self-contained static site: `index.html` plus an `img/` folder.
 3. Upload everything inside `damian/` to the damian folder.
 4. Open both links in a private browser window and run through the checklist above.
 5. Tell Ahmed when it's live, so the client can be messaged.
+
+## What changed in Revision 3 (Damian's site only, 23 December 2026)
+
+Client feedback round 3 on `damian/` only. NEL is unchanged (its feedback is still to come). Only `damian/index.html` changed; no new images.
+
+- **iPad fix:** at iPad widths (601 to 1100px) the hero now stacks: the wide wooden-background photo on top, text below on navy. The logo is bigger on iPad. Check on a real iPad in portrait and landscape.
+- Logo second line now reads "Senior Advocate • Employment Law" (box is wider).
+- **Service rating pill** (5 gold stars, "5.0") at the top of the hero. **Placeholder:** the client still has to send the link to the real reviews. Until then it is an inert `#` link. Do not launch it without a real review source.
+- New hero headline "A tough, skilful and extremely effective advocate", new intro and supporting text; "How I run a case" button removed; figures row now "35 years experience".
+- The Slater and Gordon quote is now its own section straight after the hero; "What is a Senior Advocate and why does it matter?" follows it. 35 years used everywhere.
+- "Specialist areas of law" (was "Where I can help"), new intro text, and section intros now line up with the top of their titles.
+- Whistleblowing and Discrimination cards reworded; "Security services staff" tag added.
+- FAQ "How quickly will you contact me?" removed.
+- Contact: "five quick questions"; free advice (ACAS, Citizens Advice, LawWorks) is now its own box.
 
 ## What changed in Revision 2
 
