@@ -25,6 +25,25 @@ Each folder is a self-contained static site: `index.html` plus an `img/` folder.
 4. Open both links in a private browser window and run through the checklist above.
 5. Tell Ahmed when it's live, so the client can be messaged.
 
+## Damian's inner pages: stage 1 (23 December 2026)
+
+The first two inner pages for `damian/` are in. More follow in the same style (7 more law pages, How I can help, Cases, Endorsements, Fees, FAQ, Contact, Articles, Legal).
+
+| File | Page | Link on the test site |
+| --- | --- | --- |
+| `damian/index.html` | Homepage (menu and footer now link to the two new pages) | https://damian.web-testlink.com |
+| `damian/profile.html` | Profile | https://damian.web-testlink.com/profile.html |
+| `damian/whistleblowing.html` | Whistleblowing (first law page, the template for the other 7) | https://damian.web-testlink.com/whistleblowing.html |
+| `damian/img/damian-portrait.jpg` | Photo used on Profile (re-added) | |
+
+**Deploy:** upload these four files to the Damian test folder, keeping `img/` beside the HTML files. Nothing else changes. NEL is untouched.
+
+**Notes for the dev team:**
+- Links to pages that are not built yet are still dead `#` links on purpose. Links between built pages (homepage, Profile, Whistleblowing) work.
+- Every inner page shares one header, footer and style, copied from the homepage. In WordPress, build these as one theme header/footer and reusable blocks: page header with "At a glance" box, sticky "On this page" list, numbered sections, cards, ladder, callouts, time-limit checker, "How I help" band, related pages, contact band.
+- Page content is **draft for Damian's approval**, especially the legal statements (time limits, interim relief, good faith). Do not change wording without checking with Ahmed.
+- Each page keeps `noindex, nofollow` until launch.
+
 ## What changed in Revision 3 (Damian's site only, 23 December 2026)
 
 Client feedback round 3 on `damian/` only. NEL is unchanged (its feedback is still to come). Only `damian/index.html` changed; no new images.

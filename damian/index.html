@@ -473,7 +473,7 @@ footer .logo svg{height:58px}
     <div class="fg">
       <div><span class="logo"><svg viewBox="0 0 292 64" aria-hidden="true"><rect width="292" height="64" rx="2" fill="#163A66"/><rect width="6" height="64" fill="#5B9BD5"/><text x="20" y="31" fill="#fff" font-family="Hanken Grotesk,Arial,sans-serif" font-size="22" font-weight="500">Damian McCarthy</text><text x="20" y="50" fill="#9EC3EA" font-family="Hanken Grotesk,Arial,sans-serif" font-size="13" font-weight="500">Senior Advocate • Employment Law</text></svg></span><p style="margin-top:16px;max-width:26em">Whistleblowing and discrimination claims for employees. Central London, meetings by appointment, clients across England and Wales.</p></div>
       <div><h4>Expertise</h4><ul id="fexp"></ul></div>
-      <div><h4>About</h4><ul><li><a href="#">Senior Advocate explained</a></li><li><a href="#">Profile</a></li><li><a href="#">Cases</a></li><li><a href="#">Fees</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="#">Senior Advocate explained</a></li><li><a href="profile.html">Profile</a></li><li><a href="#">Cases</a></li><li><a href="#">Fees</a></li></ul></div>
       <div><h4>Contact</h4><ul><li>0333 242 3851</li><li>enquiry@natemplaw.co.uk</li><li><a href="#">Nationwide Employment Lawyers</a></li></ul></div>
     </div>
     <div class="reg">
@@ -518,9 +518,10 @@ const MENU=[
  {t:'Cases',href:'#'},
  {t:'Insights',items:POSTS.map(p=>[p[1],p[0]]).concat([['All articles','']])},
  {t:'Fees',href:'#'}];
-const lk=i=>`<a href="#"><i aria-hidden="true">${esc(i[0][0])}</i><span style="margin:0"><b>${esc(i[0])}</b>${i[1]?`<span>${esc(i[1])}</span>`:''}</span></a>`;
+const PG={'Profile':'profile.html','Whistleblowing':'whistleblowing.html'};const pg=n=>PG[n]||'#';
+const lk=i=>`<a href="${pg(i[0])}"><i aria-hidden="true">${esc(i[0][0])}</i><span style="margin:0"><b>${esc(i[0])}</b>${i[1]?`<span>${esc(i[1])}</span>`:''}</span></a>`;
 $('#mainnav').innerHTML=MENU.map((m,k)=>m.href?`<a class="nb" href="#">${m.t}</a>`:`<div class="dd"><button class="nb" type="button" aria-expanded="false" aria-controls="p${k}">${m.t} ${chev}</button><div class="panel" id="p${k}"><div class="grid">${m.items.map(lk).join('')}</div></div></div>`).join('')+'<a class="btn sm" href="#contact" style="margin-left:10px">Request contact <span class="ar">→</span></a>';
-$('#drawnav').innerHTML=MENU.map(m=>m.href?`<a class="lk" href="#">${m.t}</a>`:`<details><summary>${m.t}</summary><div>${m.items.map(i=>`<a href="#">${esc(i[0])}</a>`).join('')}</div></details>`).join('');
+$('#drawnav').innerHTML=MENU.map(m=>m.href?`<a class="lk" href="#">${m.t}</a>`:`<details><summary>${m.t}</summary><div>${m.items.map(i=>`<a href="${pg(i[0])}">${esc(i[0])}</a>`).join('')}</div></details>`).join('');
 const dds=$$('.dd'),fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const close=()=>dds.forEach(d=>{d.classList.remove('open');$('.nb',d).setAttribute('aria-expanded','false')});
 dds.forEach(d=>{const b=$('.nb',d);let t,at=0;
@@ -535,7 +536,7 @@ $('#dclose').addEventListener('click',shut);$$('#drawer a').forEach(a=>a.addEven
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!dr.hidden)shut();else close()}});
 
 /* content */
-$('#fexp').innerHTML=EXP.map(e=>`<li><a href="#">${e}</a></li>`).join('');
+$('#fexp').innerHTML=EXP.map(e=>`<li><a href="${pg(e)}">${e}</a></li>`).join('');
 $('#posts').innerHTML=POSTS.map((p,i)=>`<a class="post rv${i?' d'+i:''}" href="#"><span class="d">${p[0]}</span><h3>${esc(p[1])}</h3><span class="r">Read the article →</span></a>`).join('');
 $('#track').innerHTML=STAGES.map((s,i)=>`<article class="st"><span class="n">${i+1}</span><span class="w">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p><span class="me">${s[3]}</span></article>`).join('');
 $('#files').innerHTML=FILES.map((f,i)=>`<div class="file${i?'':' open'}"><button type="button" aria-expanded="${!i}"><span><span class="t">${f[0]}</span><h3>${f[1]}</h3></span><span class="pl" aria-hidden="true">+</span></button><div class="bd"><div><p>${f[2]}</p></div></div></div>`).join('');
